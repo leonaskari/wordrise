@@ -1,0 +1,194 @@
+[
+ {
+  "dailyNumber": 1,
+  "date": "2026-12-08",
+  "start": "cold",
+  "target": "warm",
+  "par": 4,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 2,
+  "date": "2026-12-09",
+  "start": "hack",
+  "target": "mill",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 3,
+  "date": "2026-12-10",
+  "start": "lose",
+  "target": "beta",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 4,
+  "date": "2026-12-11",
+  "start": "walls",
+  "target": "cores",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 5,
+  "date": "2026-12-12",
+  "start": "piper",
+  "target": "watts",
+  "par": 6,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 6,
+  "date": "2026-12-13",
+  "start": "ranked",
+  "target": "barber",
+  "par": 4,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 7,
+  "date": "2026-12-14",
+  "start": "gas",
+  "target": "mod",
+  "par": 3,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 8,
+  "date": "2026-12-15",
+  "start": "bits",
+  "target": "sued",
+  "par": 5,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 9,
+  "date": "2026-12-16",
+  "start": "wifi",
+  "target": "code",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 10,
+  "date": "2026-12-17",
+  "start": "polo",
+  "target": "tame",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 11,
+  "date": "2026-12-18",
+  "start": "finds",
+  "target": "beats",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 12,
+  "date": "2026-12-19",
+  "start": "pairs",
+  "target": "storm",
+  "par": 8,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 13,
+  "date": "2026-12-20",
+  "start": "miller",
+  "target": "latter",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 14,
+  "date": "2026-12-21",
+  "start": "cut",
+  "target": "tag",
+  "par": 3,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 15,
+  "date": "2026-12-22",
+  "start": "good",
+  "target": "halt",
+  "par": 4,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 16,
+  "date": "2026-12-23",
+  "start": "bell",
+  "target": "hike",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 17,
+  "date": "2026-12-24",
+  "start": "dual",
+  "target": "nest",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 18,
+  "date": "2026-12-25",
+  "start": "lease",
+  "target": "boost",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 19,
+  "date": "2026-12-26",
+  "start": "hairy",
+  "target": "bonds",
+  "par": 6,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 20,
+  "date": "2026-12-27",
+  "start": "termed",
+  "target": "chased",
+  "par": 4,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 21,
+  "date": "2026-12-28",
+  "start": "lee",
+  "target": "tor",
+  "par": 3,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 22,
+  "date": "2026-12-29",
+  "start": "ping",
+  "target": "oath",
+  "par": 5,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 23,
+  "date": "2026-12-30",
+  "start": "ramp",
+  "target": "curl",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 24,
+  "date": "2026-12-31",
+  "start": "hose",
+  "target": "bend",
+  "par": 4,
+  "difficulty": "medium"
+ }
+]

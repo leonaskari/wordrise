@@ -1,0 +1,7 @@
+{
+ "epoch": "2026-12-08",
+ "mode": "dev",
+ "minAppVersion": "1.0.0",
+ "monthsAhead": 1,
+ "keepVersions": 3
+}
