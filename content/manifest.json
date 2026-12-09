@@ -1,6 +1,6 @@
 {
- "contentVersion": 3,
- "wordsVersion": 2,
+ "contentVersion": 4,
+ "wordsVersion": 3,
  "mode": "dev",
  "epoch": "2026-12-08",
  "minAppVersion": "1.0.0",
@@ -9,10 +9,10 @@
   "2027-01"
  ],
  "files": {
-  "levels.json": "2a4ff394395c159de207e517ffb4a234c2d260b63357626cf9d1c240d23c2a56",
-  "schedule-2026-12.json": "b7230446dcf99f9344d6216fdc1b01446ed3ec459a8759b2f757c2f24f229bd3",
-  "schedule-2027-01.json": "063876e9b847d52aa76fe874c5dee843978e39a69ccb963f6baa82969045a0ec",
-  "words_mid.txt": "08199a8d89ee9c19a7c388ab16c4e6bb4fc6491a6d8bf9481e5ca189ae278ea9",
+  "levels.json": "62490e425364a2b335777f7a2bd4d17bbc3866d940b7eec7bf18afd51ae8add9",
+  "schedule-2026-12.json": "09e5b9d15ef8b6d4f757653967e85fa415edd6ef15c79a888b5b4d7d66588deb",
+  "schedule-2027-01.json": "ad86b40d06da9debfa341371b6f17979d8c5e8d2e9f808d38dee7aedb70c2dfa",
+  "words_mid.txt": "018e54f0412b1b7d69b84aeca0c23d9ec190161bfc7fb1dcabae0ff6f164c84b",
   "words_valid.txt": "6fb1724ead137afa5d1276ebb7f0dcf3d54f08ed2aa72f30306264f9e8f9abbb"
  }
 }

@@ -1,0 +1,18 @@
+{
+ "contentVersion": 4,
+ "wordsVersion": 3,
+ "mode": "dev",
+ "epoch": "2026-12-08",
+ "minAppVersion": "1.0.0",
+ "scheduleMonths": [
+  "2026-12",
+  "2027-01"
+ ],
+ "files": {
+  "levels.json": "62490e425364a2b335777f7a2bd4d17bbc3866d940b7eec7bf18afd51ae8add9",
+  "schedule-2026-12.json": "09e5b9d15ef8b6d4f757653967e85fa415edd6ef15c79a888b5b4d7d66588deb",
+  "schedule-2027-01.json": "ad86b40d06da9debfa341371b6f17979d8c5e8d2e9f808d38dee7aedb70c2dfa",
+  "words_mid.txt": "018e54f0412b1b7d69b84aeca0c23d9ec190161bfc7fb1dcabae0ff6f164c84b",
+  "words_valid.txt": "6fb1724ead137afa5d1276ebb7f0dcf3d54f08ed2aa72f30306264f9e8f9abbb"
+ }
+}

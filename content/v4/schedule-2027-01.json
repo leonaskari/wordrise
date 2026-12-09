@@ -1,0 +1,278 @@
+[
+ {
+  "dailyNumber": 25,
+  "date": "2027-01-01",
+  "start": "scars",
+  "target": "stock",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 26,
+  "date": "2027-01-02",
+  "start": "wales",
+  "target": "stays",
+  "par": 7,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 27,
+  "date": "2027-01-03",
+  "start": "bonded",
+  "target": "dagger",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 28,
+  "date": "2027-01-04",
+  "start": "rot",
+  "target": "hen",
+  "par": 4,
+  "difficulty": "easy",
+  "weekly": {
+   "week": 5,
+   "start": "whose",
+   "target": "truck",
+   "par": 8,
+   "difficulty": "hard"
+  }
+ },
+ {
+  "dailyNumber": 29,
+  "date": "2027-01-05",
+  "start": "teen",
+  "target": "kits",
+  "par": 5,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 30,
+  "date": "2027-01-06",
+  "start": "mast",
+  "target": "give",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 31,
+  "date": "2027-01-07",
+  "start": "cent",
+  "target": "lush",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 32,
+  "date": "2027-01-08",
+  "start": "spine",
+  "target": "choke",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 33,
+  "date": "2027-01-09",
+  "start": "pedal",
+  "target": "moved",
+  "par": 6,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 34,
+  "date": "2027-01-10",
+  "start": "rested",
+  "target": "marked",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 35,
+  "date": "2027-01-11",
+  "start": "tad",
+  "target": "spy",
+  "par": 3,
+  "difficulty": "easy",
+  "weekly": {
+   "week": 6,
+   "start": "faster",
+   "target": "stated",
+   "par": 8,
+   "difficulty": "hard"
+  }
+ },
+ {
+  "dailyNumber": 36,
+  "date": "2027-01-12",
+  "start": "logs",
+  "target": "just",
+  "par": 5,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 37,
+  "date": "2027-01-13",
+  "start": "fond",
+  "target": "pact",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 38,
+  "date": "2027-01-14",
+  "start": "sake",
+  "target": "roll",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 39,
+  "date": "2027-01-15",
+  "start": "cards",
+  "target": "maker",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 40,
+  "date": "2027-01-16",
+  "start": "furry",
+  "target": "takes",
+  "par": 7,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 41,
+  "date": "2027-01-17",
+  "start": "headed",
+  "target": "status",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 42,
+  "date": "2027-01-18",
+  "start": "huh",
+  "target": "aye",
+  "par": 4,
+  "difficulty": "easy",
+  "weekly": {
+   "week": 7,
+   "start": "dread",
+   "target": "brain",
+   "par": 8,
+   "difficulty": "hard"
+  }
+ },
+ {
+  "dailyNumber": 43,
+  "date": "2027-01-19",
+  "start": "fine",
+  "target": "peas",
+  "par": 4,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 44,
+  "date": "2027-01-20",
+  "start": "hulk",
+  "target": "save",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 45,
+  "date": "2027-01-21",
+  "start": "diet",
+  "target": "same",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 46,
+  "date": "2027-01-22",
+  "start": "bands",
+  "target": "wires",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 47,
+  "date": "2027-01-23",
+  "start": "teams",
+  "target": "grows",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 48,
+  "date": "2027-01-24",
+  "start": "slices",
+  "target": "shares",
+  "par": 4,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 49,
+  "date": "2027-01-25",
+  "start": "woo",
+  "target": "fry",
+  "par": 4,
+  "difficulty": "easy",
+  "weekly": {
+   "week": 8,
+   "start": "grains",
+   "target": "gloves",
+   "par": 8,
+   "difficulty": "hard"
+  }
+ },
+ {
+  "dailyNumber": 50,
+  "date": "2027-01-26",
+  "start": "link",
+  "target": "vase",
+  "par": 4,
+  "difficulty": "easy"
+ },
+ {
+  "dailyNumber": 51,
+  "date": "2027-01-27",
+  "start": "lied",
+  "target": "dove",
+  "par": 6,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 52,
+  "date": "2027-01-28",
+  "start": "mood",
+  "target": "fade",
+  "par": 5,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 53,
+  "date": "2027-01-29",
+  "start": "posts",
+  "target": "piper",
+  "par": 4,
+  "difficulty": "medium"
+ },
+ {
+  "dailyNumber": 54,
+  "date": "2027-01-30",
+  "start": "stove",
+  "target": "spicy",
+  "par": 5,
+  "difficulty": "hard"
+ },
+ {
+  "dailyNumber": 55,
+  "date": "2027-01-31",
+  "start": "danger",
+  "target": "kitten",
+  "par": 6,
+  "difficulty": "hard"
+ }
+]
